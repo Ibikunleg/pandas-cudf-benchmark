@@ -38,7 +38,7 @@ The primary objectives are to:
 | Jupyter Notebook | Interactive development and experimentation |
 | NVIDIA CUDA | GPU computing infrastructure |
 
-## 📅Dataset
+## 📊Dataset
 
 **UCI Online Retail Dataset**
 
@@ -216,145 +216,129 @@ Skipping cuDF for 10M: insufficient estimated VRAM headroom.
 - The results are presnted as a table below:
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
+<div align="center">
 
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th>Library</th>
-      <th>Dataset</th>
-      <th>Operation</th>
-      <th>Pandas</th>
-      <th>cuDF</th>
-      <th>GPU Speedup</th>
-      <th>Winner</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>10M</td>
-      <td>Filtering</td>
-      <td>0.204159</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>No result for cuDF</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td>10M</td>
-      <td>GroupBy</td>
-      <td>0.373078</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>No result for cuDF</td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td>10M</td>
-      <td>Join</td>
-      <td>1.660683</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>No result for cuDF</td>
-    </tr>
-    <tr>
-      <th>3</th>
-      <td>10M</td>
-      <td>Sorting</td>
-      <td>10.519019</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>No result for cuDF</td>
-    </tr>
-    <tr>
-      <th>4</th>
-      <td>1M</td>
-      <td>Filtering</td>
-      <td>0.010506</td>
-      <td>0.008352</td>
-      <td>1.257905</td>
-      <td>cuDF</td>
-    </tr>
-    <tr>
-      <th>5</th>
-      <td>1M</td>
-      <td>GroupBy</td>
-      <td>0.023459</td>
-      <td>0.011335</td>
-      <td>2.069626</td>
-      <td>cuDF</td>
-    </tr>
-    <tr>
-      <th>6</th>
-      <td>1M</td>
-      <td>Join</td>
-      <td>0.068501</td>
-      <td>0.065796</td>
-      <td>1.041101</td>
-      <td>cuDF</td>
-    </tr>
-    <tr>
-      <th>7</th>
-      <td>1M</td>
-      <td>Sorting</td>
-      <td>0.166717</td>
-      <td>0.039632</td>
-      <td>4.206658</td>
-      <td>cuDF</td>
-    </tr>
-    <tr>
-      <th>8</th>
-      <td>5M</td>
-      <td>Filtering</td>
-      <td>0.009373</td>
-      <td>0.008522</td>
-      <td>1.099823</td>
-      <td>cuDF</td>
-    </tr>
-    <tr>
-      <th>9</th>
-      <td>5M</td>
-      <td>GroupBy</td>
-      <td>0.021630</td>
-      <td>0.009026</td>
-      <td>2.396470</td>
-      <td>cuDF</td>
-    </tr>
-    <tr>
-      <th>10</th>
-      <td>5M</td>
-      <td>Join</td>
-      <td>0.063612</td>
-      <td>0.039693</td>
-      <td>1.602585</td>
-      <td>cuDF</td>
-    </tr>
-    <tr>
-      <th>11</th>
-      <td>5M</td>
-      <td>Sorting</td>
-      <td>0.088853</td>
-      <td>0.034764</td>
-      <td>2.555881</td>
-      <td>cuDF</td>
-    </tr>
-  </tbody>
-</table>
+  <table>
+    <thead>
+      <tr>
+        <th align="center">Dataset</th>
+        <th align="center">Operation</th>
+        <th align="center">Pandas (CPU)</th>
+        <th align="center">cuDF (GPU)</th>
+        <th align="center">GPU Speedup</th>
+        <th align="center">Winner</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">10M</td>
+        <td align="center">Filtering</td>
+        <td align="center">0.2042s</td>
+        <td align="center">N/A</td>
+        <td align="center">N/A</td>
+        <td align="center">Incomplete</td>
+      </tr>
+      <tr>
+        <td align="center">10M</td>
+        <td align="center">GroupBy</td>
+        <td align="center">0.3731s</td>
+        <td align="center">N/A</td>
+        <td align="center">N/A</td>
+        <td align="center">Incomplete</td>
+      </tr>
+      <tr>
+        <td align="center">10M</td>
+        <td align="center">Join</td>
+        <td align="center">1.6607s</td>
+        <td align="center">N/A</td>
+        <td align="center">N/A</td>
+        <td align="center">Incomplete</td>
+      </tr>
+      <tr>
+        <td align="center">10M</td>
+        <td align="center">Sorting</td>
+        <td align="center">10.5190s</td>
+        <td align="center">N/A</td>
+        <td align="center">N/A</td>
+        <td align="center">Incomplete</td>
+      </tr>
+      <tr>
+        <td align="center">1M</td>
+        <td align="center">Filtering</td>
+        <td align="center">0.0105s</td>
+        <td align="center">0.0084s</td>
+        <td align="center">1.26x</td>
+        <td align="center">cuDF</td>
+      </tr>
+      <tr>
+        <td align="center">1M</td>
+        <td align="center">GroupBy</td>
+        <td align="center">0.0235s</td>
+        <td align="center">0.0113s</td>
+        <td align="center">2.07x</td>
+        <td align="center">cuDF</td>
+      </tr>
+      <tr>
+        <td align="center">1M</td>
+        <td align="center">Join</td>
+        <td align="center">0.0685s</td>
+        <td align="center">0.0658s</td>
+        <td align="center">1.04x</td>
+        <td align="center">cuDF</td>
+      </tr>
+      <tr>
+        <td align="center">1M</td>
+        <td align="center">Sorting</td>
+        <td align="center">0.1667s</td>
+        <td align="center">0.0396s</td>
+        <td align="center">4.21x</td>
+        <td align="center">cuDF</td>
+      </tr>
+      <tr>
+        <td align="center">5M</td>
+        <td align="center">Filtering</td>
+        <td align="center">0.0094s</td>
+        <td align="center">0.0085s</td>
+        <td align="center">1.10x</td>
+        <td align="center">cuDF</td>
+      </tr>
+      <tr>
+        <td align="center">5M</td>
+        <td align="center">GroupBy</td>
+        <td align="center">0.0216s</td>
+        <td align="center">0.0090s</td>
+        <td align="center">2.40x</td>
+        <td align="center">cuDF</td>
+      </tr>
+      <tr>
+        <td align="center">5M</td>
+        <td align="center">Join</td>
+        <td align="center">0.0636s</td>
+        <td align="center">0.0397s</td>
+        <td align="center">1.60x</td>
+        <td align="center">cuDF</td>
+      </tr>
+      <tr>
+        <td align="center">5M</td>
+        <td align="center">Sorting</td>
+        <td align="center">0.0889s</td>
+        <td align="center">0.0348s</td>
+        <td align="center">2.56x</td>
+        <td align="center">cuDF</td>
+      </tr>
+    </tbody>
+  </table>
+
 </div>
 
+A few observations worth highlighting based on the benchmark results:
+- 1M rows: cuDF wins all four operations.
+- 5M rows: cuDF also wins all four operations.
+- 10M rows: cuDF did not return results, so no performance comparison can be established.
+
+Best observed result:
+ 4.21x speedup for sorting at 1M rows.
 
 - The memory limit is illustrated below:
 
